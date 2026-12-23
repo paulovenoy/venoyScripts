@@ -4,13 +4,13 @@
 
 Quer alternar o título da aba, revezar dois banners ou mostrar quanto falta para o frete grátis? Cada efeito tem seu próprio arquivo. Escolha só os que vai usar.
 
-[Baixar coleção](https://github.com/paulovenoy/venoyScripts/archive/refs/heads/main.zip) · [WordPress](#wordpress) · [Catálogo](#catálogo)
+[**Testar os 30 scripts ↗**](https://paulovenoy.github.io/venoyScripts/) · [Baixar coleção](https://github.com/paulovenoy/venoyScripts/archive/refs/heads/main.zip) · [WordPress](#wordpress) · [Catálogo](#catálogo)
 
-![Galeria com exemplo do título animado e botão de copiar](galeria.png)
+[![Galeria com exemplo do título animado e botão de copiar](galeria.png)](https://paulovenoy.github.io/venoyScripts/)
 
 ## Galeria
 
-Extraia o ZIP e abra [index.html](index.html) no navegador. A galeria funciona localmente. Pesquise pelo efeito, teste na prévia e clique em **Copiar código**. Cole o trecho antes de `</body>` no seu HTML, no ponto onde o componente vai aparecer. Edite os textos, valores e destinos do exemplo.
+[Abra a galeria online](https://paulovenoy.github.io/venoyScripts/) ou extraia o ZIP e abra [index.html](index.html) no navegador. A galeria funciona localmente. Pesquise pelo efeito, teste na prévia e clique em **Copiar código**. Cole o trecho antes de `</body>` no seu HTML, no ponto onde o componente vai aparecer. Edite os textos, valores e destinos do exemplo.
 
 ## Título animado
 
