@@ -6,6 +6,8 @@ Quer alternar o título da aba, revezar dois banners ou mostrar quanto falta par
 
 [Baixar coleção](https://github.com/paulovenoy/venoyScripts/archive/refs/heads/main.zip) · [WordPress](#wordpress) · [Catálogo](#catálogo)
 
+![Galeria com exemplo do título animado e botão de copiar](galeria.png)
+
 ## Galeria
 
 Extraia o ZIP e abra [index.html](index.html) no navegador. A galeria funciona localmente. Pesquise pelo efeito, teste na prévia e clique em **Copiar código**. Cole o trecho antes de `</body>` no seu HTML, no ponto onde o componente vai aparecer. Edite os textos, valores e destinos do exemplo.
